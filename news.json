@@ -1,13 +1,20 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-26T03:17:21.903420",
+    "lastUpdated": "2026-12-03T20:47:33.647272",
     "dataMode": "illustrative"
   },
   "events": [
     {
-      "date": "26 Nov",
+      "date": "03 Dec",
       "sector": "All",
-      "text": "Labor Shortages Could Derail Canada’s Oil and Gas Growth Momentum (OilPrice.com)",
+      "text": "EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk (OilPrice.com)",
+      "direction": "up",
+      "dirLabel": "Severity ↑"
+    },
+    {
+      "date": "03 Dec",
+      "sector": "All",
+      "text": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver (OilPrice.com)",
       "direction": "up",
       "dirLabel": "Severity ↑"
     }
