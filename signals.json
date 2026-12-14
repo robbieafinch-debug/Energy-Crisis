@@ -1,7 +1,7 @@
 {
   "meta": {
-    "readingWindow": "Sun 13 Dec 2026",
-    "lastUpdated": "2026-12-13T08:56:15.595513",
+    "readingWindow": "Mon 14 Dec 2026",
+    "lastUpdated": "2026-12-14T09:15:33.375520",
     "dataMode": "partial-live"
   },
   "vertical": [
@@ -19,7 +19,6 @@
       "statusLabel": "Breached",
       "threshold": "Brent crude stays above US$100 a barrel for four weeks or longer.",
       "spark": [
-        91.8,
         98.28,
         98.28,
         98.28,
@@ -27,13 +26,13 @@
         98.28,
         98.28,
         98.28,
+        101.36,
         101.36,
         101.36,
         101.36,
         101.36
       ],
       "twelve": [
-        91.8,
         98.28,
         98.28,
         98.28,
@@ -41,6 +40,7 @@
         98.28,
         98.28,
         98.28,
+        101.36,
         101.36,
         101.36,
         101.36,
