@@ -1,7 +1,7 @@
 {
   "meta": {
-    "readingWindow": "Wed 16 Dec 2026",
-    "lastUpdated": "2026-12-16T09:22:33.438224",
+    "readingWindow": "Thu 17 Dec 2026",
+    "lastUpdated": "2026-12-17T01:39:33.210102",
     "dataMode": "partial-live"
   },
   "vertical": [
@@ -10,13 +10,13 @@
       "sector": "Power",
       "name": "Brent crude",
       "desc": "Global oil benchmark",
-      "value": "101.36",
+      "value": "83.33",
       "unit": "USD/bbl",
-      "change": "+0.0%",
+      "change": "−17.8%",
       "changeDir": "up",
       "directionMeaning": "up-is-bad",
-      "status": "breached",
-      "statusLabel": "Breached",
+      "status": "quiet",
+      "statusLabel": "Quiet",
       "threshold": "Brent crude stays above US$100 a barrel for four weeks or longer.",
       "spark": [
         98.28,
@@ -24,13 +24,13 @@
         98.28,
         98.28,
         98.28,
-        98.28,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
-        101.36
+        101.36,
+        83.33
       ],
       "twelve": [
         98.28,
@@ -38,13 +38,13 @@
         98.28,
         98.28,
         98.28,
-        98.28,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
-        101.36
+        101.36,
+        83.33
       ],
       "thresholdLine": 100,
       "tsMin": 55,
