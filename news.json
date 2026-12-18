@@ -1,13 +1,20 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T09:22:33.438197",
+    "lastUpdated": "2026-12-18T00:01:49.237164",
     "dataMode": "illustrative"
   },
   "events": [
     {
-      "date": "16 Dec",
+      "date": "18 Dec",
       "sector": "All",
-      "text": "UK Hits Russia With New Sanctions Over Energy Cyberattack (OilPrice.com)",
+      "text": "Nigeria hit by nationwide blackouts after power grid collapse (BBC World)",
+      "direction": "up",
+      "dirLabel": "Severity ↑"
+    },
+    {
+      "date": "18 Dec",
+      "sector": "All",
+      "text": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen (OilPrice.com)",
       "direction": "up",
       "dirLabel": "Severity ↑"
     }

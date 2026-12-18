@@ -1,7 +1,7 @@
 {
   "meta": {
-    "readingWindow": "Thu 17 Dec 2026",
-    "lastUpdated": "2026-12-17T01:39:33.210102",
+    "readingWindow": "Fri 18 Dec 2026",
+    "lastUpdated": "2026-12-18T00:01:49.237192",
     "dataMode": "partial-live"
   },
   "vertical": [
@@ -12,7 +12,7 @@
       "desc": "Global oil benchmark",
       "value": "83.33",
       "unit": "USD/bbl",
-      "change": "−17.8%",
+      "change": "+0.0%",
       "changeDir": "up",
       "directionMeaning": "up-is-bad",
       "status": "quiet",
@@ -23,13 +23,13 @@
         98.28,
         98.28,
         98.28,
-        98.28,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
+        83.33,
         83.33
       ],
       "twelve": [
@@ -37,13 +37,13 @@
         98.28,
         98.28,
         98.28,
-        98.28,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
         101.36,
+        83.33,
         83.33
       ],
       "thresholdLine": 100,
