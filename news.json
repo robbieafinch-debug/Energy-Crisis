@@ -1,20 +1,13 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T00:01:49.237164",
+    "lastUpdated": "2026-12-19T00:00:05.966803",
     "dataMode": "illustrative"
   },
   "events": [
     {
-      "date": "18 Dec",
+      "date": "19 Dec",
       "sector": "All",
-      "text": "Nigeria hit by nationwide blackouts after power grid collapse (BBC World)",
-      "direction": "up",
-      "dirLabel": "Severity ↑"
-    },
-    {
-      "date": "18 Dec",
-      "sector": "All",
-      "text": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen (OilPrice.com)",
+      "text": "Iran's Factories Lose Power as Gas Shortages Worsen (OilPrice.com)",
       "direction": "up",
       "dirLabel": "Severity ↑"
     }
