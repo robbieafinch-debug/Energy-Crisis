@@ -1,7 +1,7 @@
 {
   "meta": {
-    "readingWindow": "Wed 30 Dec 2026",
-    "lastUpdated": "2026-12-30T01:43:45.604453",
+    "readingWindow": "Thu 31 Dec 2026",
+    "lastUpdated": "2026-12-31T01:26:19.763960",
     "dataMode": "partial-live"
   },
   "vertical": [
@@ -10,9 +10,9 @@
       "sector": "Power",
       "name": "Brent crude",
       "desc": "Global oil benchmark",
-      "value": "93.05",
+      "value": "88.09",
       "unit": "USD/bbl",
-      "change": "+0.0%",
+      "change": "−5.3%",
       "changeDir": "up",
       "directionMeaning": "up-is-bad",
       "status": "approaching",
@@ -23,28 +23,28 @@
         83.33,
         83.33,
         83.33,
-        83.33,
         93.05,
         93.05,
         93.05,
         93.05,
         93.05,
         93.05,
-        93.05
+        93.05,
+        88.09
       ],
       "twelve": [
         83.33,
         83.33,
         83.33,
         83.33,
-        83.33,
         93.05,
         93.05,
         93.05,
         93.05,
         93.05,
         93.05,
-        93.05
+        93.05,
+        88.09
       ],
       "thresholdLine": 100,
       "tsMin": 55,
