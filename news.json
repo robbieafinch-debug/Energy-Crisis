@@ -1,13 +1,20 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T01:44:35.462967",
+    "lastUpdated": "2027-01-02T01:45:28.735512",
     "dataMode": "illustrative"
   },
   "events": [
     {
-      "date": "01 Jan",
+      "date": "02 Jan",
       "sector": "All",
-      "text": "Energy bills rise for millions as new price cap kicks in (BBC Business)",
+      "text": "Energy bills rise for millions as price cap jumps by 26% (BBC Business)",
+      "direction": "up",
+      "dirLabel": "Severity ↑"
+    },
+    {
+      "date": "02 Jan",
+      "sector": "All",
+      "text": "Energy bills rise for millions as price cap jumps by 26% (BBC Business)",
       "direction": "up",
       "dirLabel": "Severity ↑"
     }
